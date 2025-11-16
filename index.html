@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorDash POS | Food Delivery System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* COPY ALL THE CSS FROM THE BEAUTIFUL UI EXAMPLE */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        :root { --primary: #ff6b6b; --primary-dark: #ff5252; --secondary: #4ecdc4; /* ... rest of CSS variables */ }
+        body { background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%); color: var(--text); min-height: 100vh; }
+        /* ... PASTE ALL THE CSS STYLES HERE ... */
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- COPY THE ENTIRE HTML STRUCTURE FROM THE BEAUTIFUL UI EXAMPLE -->
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <h1>FlavorDash POS</h1>
+            </div>
+            <!-- ... REST OF HTML CODE ... -->
+        </div>
+    </div>
+
+    <script>
+        // COPY ALL THE JAVASCRIPT FROM THE BEAUTIFUL UI EXAMPLE
+        document.addEventListener('DOMContentLoaded', function() {
+            // Category tabs
+            const categoryTabs = document.querySelectorAll('.category-tab');
+            categoryTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    categoryTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+            
+            // ... REST OF JAVASCRIPT CODE ...
+        });
+    </script>
+</body>
+</html>
